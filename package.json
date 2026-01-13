@@ -1,9 +1,18 @@
 {
+  "name": "@ianmaleney/sheets-api-helper",
+  "version": "1.0.0",
+  "description": "A helper library for interacting with the Google Sheets API using Node.js.",
+  "main": "index.js",
+  "author": "Ian Maleney <ian@fallowmedia.com>",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "@google-cloud/local-auth": "^2.1.0",
     "dotenv": "^17.2.3",
     "googleapis": "^105.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "test": "bun test"
