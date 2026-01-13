@@ -1,0 +1,6 @@
+gkey.json
+.env
+node_modules
+service_key.json
+credentials.json
+credentials_OLD.json
